@@ -1,0 +1,15 @@
+{
+  "background": "#0D130F",
+  "surface": "#171F1A",
+  "surfaceElevated": "#212B24",
+  "border": "#2B382F",
+  "primary": "#B9F27C",
+  "mint": "#34D399",
+  "textPrimary": "#F4F7F5",
+  "textSecondary": "#8E9B92",
+  "calories": "#B9F27C",
+  "protein": "#34D399",
+  "carbs": "#FBBF24",
+  "fat": "#FB7185",
+  "tabBar": "#121914"
+}

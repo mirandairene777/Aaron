@@ -1,0 +1,7 @@
+project_id = "Aaron"
+
+[functions.analyze-meal]
+verify_jwt = false
+
+[functions.ask-irene-daily]
+verify_jwt = false
